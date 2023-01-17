@@ -18,7 +18,7 @@ Setting up a new environment is not the easiest thing in the world, but it is do
 1. [Set up Amusewiki](https://amusewiki.org/library/install) on your target. For now, you can configure it however you'd like, as long as it works.
 1. Configure, build, and run our h fork.
    1. Install the dependencies: git, pyenv, node.js, yarn, and docker. Note that node.js, yarn, and docker might need versions that don't ship in the OS package repos. FIXME: document versions needed.
-   1. Create a user for h to run as. This can technically be an existing user, such as the user Amusewiki runs as, but compartmentalizing into its own user is a little bit safer and cleaner.
+   1. Create a linux user for h to run as. This can technically be an existing user, such as the user Amusewiki runs as, but compartmentalizing into its own user is a little bit safer and cleaner.
    1. Clone the h repo.
    1. FIXME: detail how to configure h. For now, check out [h's developer documentation](https://h.readthedocs.io/en/latest/developing/install/), but note that it's out of date and also doesn't perfectly match our fork.
    1. Run `make services` to run the services h depends on as a docker daemon. Unless you're doing something to change these services, you generally only need to do this once per boot.
